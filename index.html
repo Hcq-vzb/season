@@ -141,6 +141,14 @@ overflow: visible !important;
 }
 </style>
 <meta property="og:image" content="https://seasoningpackagingmachinery.com/wp-content/themes/serac/assets/img/logo.png" />
+<style id="mobile-fix">
+/* 移动端适配补丁 2026-12-03：logo 的 HTML width=413 撑破视口 */
+@media (max-width: 767px) {
+  html, body { overflow-x: hidden !important; max-width: 100% !important; }
+  a.logo { display: block !important; max-width: 66vw !important; }
+  a.logo img { max-width: 100% !important; width: auto !important; height: auto !important; }
+}
+</style>
 </head>
 <body class="home wp-singular page-template page-template-homepage page-template-homepage-php page page-id-778 wp-theme-serac">
 <!-- Google Tag Manager (noscript) -->

@@ -7,7 +7,7 @@
   if (window.__kiwlLiveChatInit) return;
   window.__kiwlLiveChatInit = true;
 
-  var PHONE = "8617751189576";
+  var PHONE = "8618551189248";
   var SITE = "https://seasoningpackagingmachinery.com/";
 
   function publicPageUrl() {

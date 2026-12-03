@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var WA_NUMBER = '8618551189248';
+  var WA_NUMBER = '8617751189576';
   var BRAND = 'KIWL Packaging Machinery';
   var SITE = 'https://seasoningpackagingmachinery.com';
 
